@@ -1,0 +1,6 @@
+schema = 1
+id = "omp-pr-watch"
+name = "OMP PR Watch Alerts"
+version = "0.1.0"
+description = "Show PR watch banners in the top-right corner of the Tern window."
+window = "window.luau"

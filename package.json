@@ -1,0 +1,27 @@
+{
+  "name": "omp-github-event-streams",
+  "version": "0.2.0",
+  "description": "GitHub Event Streams pull-request waits and watches for omp",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tgruben-circuit/omp-github-event-streams.git"
+  },
+  "homepage": "https://github.com/tgruben-circuit/omp-github-event-streams#readme",
+  "files": [
+    "index.ts",
+    "README.md",
+    "tern/"
+  ],
+  "omp": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "keywords": [
+    "omp",
+    "github",
+    "event-streams",
+    "pull-requests"
+  ]
+}
